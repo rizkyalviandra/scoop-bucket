@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/rizkyalviandra/monoforge/releases/download/v0.1.0/monoforge_0.1.0_windows_amd64.zip",
+            "bin": [
+                "monoforge.exe"
+            ],
+            "hash": "1afeaefdd2e6c14ee00639eab83e1acd81112ed8664f523a667da6728fc2a580"
+        }
+    },
+    "homepage": "https://github.com/rizkyalviandra/monoforge",
+    "license": "MIT",
+    "description": "Generate a polyglot monorepo with one app per layer (API, web, mobile)."
+}
