@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rizkyalviandra/monoforge/releases/download/v0.1.1/monoforge_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/rizkyalviandra/monoforge/releases/download/v0.1.2/monoforge_0.1.2_windows_amd64.zip",
             "bin": [
                 "monoforge.exe"
             ],
-            "hash": "a9a435f72099496c92ff7dc811394d5e0e1d46adac7bf55f39c4acc1f1e9ab22"
+            "hash": "1cfc1d954a977a9407eff61a630ef0bb87d9c7adaa7c8ca22d488e060cd9166a"
         }
     },
     "homepage": "https://github.com/rizkyalviandra/monoforge",
